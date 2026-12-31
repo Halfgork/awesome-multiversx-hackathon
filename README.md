@@ -39,6 +39,7 @@ This community-maintained repo is designed for MultiversX Hackathon participants
 - [AI Agents on MultiversX with Eliza Framework - Plugin and Client Systems](https://www.youtube.com/watch?v=G-GPnjD-kMU)
 - [Get started with Ollama](https://www.youtube.com/watch?v=ei_o4a1l9Eo)
 - [Run AI Agents in your browser](https://www.youtube.com/watch?v=CtV5qCkhZ_I)
+- [Watchkeeper MCP](https://watchkeeperapp.io/connector) - Free, read-only MCP server that lets AI agents check MultiversX wallet Guardian status and decode transactions.
 
 ## dApp Boilerplates
 - [dApp Template](https://github.com/multiversx/mx-template-dapp) - Official MultiversX dApp template
